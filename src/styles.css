@@ -667,6 +667,23 @@ footer a:hover {
   background: var(--mint);
 }
 
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.button-scholar {
+  border-color: rgba(255, 255, 255, 0.72);
+  color: var(--white);
+}
+
+.button-scholar:hover {
+  background: var(--white);
+  color: var(--blue-dark);
+}
+
 footer {
   max-width: var(--max-width);
   min-height: 120px;

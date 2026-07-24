@@ -76,6 +76,13 @@ export default function Home() {
           <a href="#research">Research</a>
           <a href="#experience">Experience</a>
           <a href="#awards">Awards</a>
+          <a
+            href="https://scholar.google.com/citations?user=RTMEkKMAAAAJ&hl=en&oi=ao"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Scholar ↗
+          </a>
         </nav>
         <a className="header-cta" href="/ziang-tian-cv.pdf" download>
           Download CV <span aria-hidden="true">↓</span>
@@ -151,7 +158,6 @@ export default function Home() {
             <p className="education-date">2025 — 2028 expected</p>
             <h3>PhD · Information Engineering</h3>
             <p>Università degli Studi di Padova</p>
-            <span>CSC National Scholarship</span>
           </article>
           <article>
             <p className="education-date">2022 — 2025</p>
@@ -284,9 +290,19 @@ export default function Home() {
           Interested in optimal control, learning-based methods or intelligent
           vehicles? I&apos;d be glad to connect.
         </p>
-        <a className="button button-light" href="mailto:ziang.tian@phd.unipd.it">
-          ziang.tian@phd.unipd.it <span aria-hidden="true">↗</span>
-        </a>
+        <div className="contact-actions">
+          <a className="button button-light" href="mailto:ziang.tian@phd.unipd.it">
+            ziang.tian@phd.unipd.it <span aria-hidden="true">↗</span>
+          </a>
+          <a
+            className="button button-scholar"
+            href="https://scholar.google.com/citations?user=RTMEkKMAAAAJ&hl=en&oi=ao"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Google Scholar <span aria-hidden="true">↗</span>
+          </a>
+        </div>
       </section>
 
       <footer>
