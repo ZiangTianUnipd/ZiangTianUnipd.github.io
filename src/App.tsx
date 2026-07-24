@@ -86,7 +86,7 @@ export default function Home() {
         <div className="hero-copy">
           <h1>Zi&apos;ang Tian</h1>
           <p className="hero-lede">
-            Developing learning-enabled optimal control methods for intelligent
+            Developing learning-based optimal control methods for intelligent
             and electrified vehicles.
           </p>
           <p className="hero-affiliation">
