@@ -90,7 +90,11 @@ export default function Home() {
             and electrified vehicles.
           </p>
           <p className="hero-affiliation">
-            PhD student at <strong>Università degli Studi di Padova</strong>
+            <strong>PhD Student</strong>
+            <br />
+            Dipartimento di Ingegneria dell&apos;Informazione
+            <br />
+            Università degli Studi di Padova
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="mailto:ziang.tian@phd.unipd.it">
@@ -127,10 +131,12 @@ export default function Home() {
           <h2>Control theory, made intelligent.</h2>
           <div className="intro-copy">
             <p>
-              I am a PhD researcher in Information Engineering working at the
-              intersection of deep learning and optimal control. My research
-              explores how data-driven models can support safe, efficient and
-              real-time decision-making for complex dynamical systems.
+              I am a PhD student in the Dipartimento di Ingegneria
+              dell&apos;Informazione at Università degli Studi di Padova, working
+              at the intersection of deep learning and optimal control. My
+              research explores how data-driven models can support safe,
+              efficient and real-time decision-making for complex dynamical
+              systems.
             </p>
             <p>
               Before joining Padova, I completed both my M.Eng. in Vehicle
@@ -288,7 +294,7 @@ export default function Home() {
           <span className="brand-mark">ZT</span>
           <span>Zi&apos;ang Tian</span>
         </div>
-        <p>PhD Researcher · Padova, Italy</p>
+        <p>PhD Student · Padova, Italy</p>
         <a href="#top">Back to top ↑</a>
       </footer>
     </main>

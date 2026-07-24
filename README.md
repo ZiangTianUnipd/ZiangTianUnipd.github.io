@@ -1,7 +1,7 @@
 # Zi'ang Tian — Academic Website
 
-Personal academic website for Zi'ang Tian, PhD researcher in Information
-Engineering at Università degli Studi di Padova.
+Personal academic website for Zi'ang Tian, PhD student in the Dipartimento di
+Ingegneria dell'Informazione at Università degli Studi di Padova.
 
 **Live site:** [ziangtianunipd.github.io](https://ziangtianunipd.github.io/)
 
