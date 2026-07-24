@@ -286,7 +286,7 @@ export default function Home() {
       <footer>
         <div>
           <span className="brand-mark">ZT</span>
-          <span>Zi&apos;ang Tian · 田子昂</span>
+          <span>Zi&apos;ang Tian</span>
         </div>
         <p>PhD Researcher · Padova, Italy</p>
         <a href="#top">Back to top ↑</a>
