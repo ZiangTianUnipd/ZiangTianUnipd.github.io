@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ziang Tian - Homepage</title>
+  <meta name="description" content="Ziang Tian, Ph.D. student at the Department of Information Engineering, University of Padova, working on deep learning, optimal control and intelligent vehicles.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ziang Tian - Homepage">
+  <meta property="og:description" content="Learning-based optimal control for intelligent and electrified vehicles.">
+  <meta property="og:image" content="https://ziangtianunipd.github.io/images/avatar.jpg">
+  <meta property="og:url" content="https://ziangtianunipd.github.io/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/jpeg" href="images/avatar.jpg">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    :root {
+      --text: #222;
+      --muted: #666;
+      --link: #1a5fb4;
+      --line: #e5e5e5;
+      --bg-soft: #f7f8fa;
+      --accent: #b35900;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text);
+      background: #fff;
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* top nav */
+    .masthead {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,0.96);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      max-width: 1180px; margin: 0 auto; padding: 14px 24px;
+      display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center;
+    }
+    .nav a { color: var(--muted); font-size: 15px; }
+    .nav a:hover { color: var(--text); text-decoration: none; }
+    .nav .brand { color: var(--text); font-weight: 700; margin-right: auto; }
+
+    /* layout */
+    main {
+      max-width: 1180px; margin: 0 auto; padding: 36px 24px 80px;
+      display: grid; grid-template-columns: 260px 1fr; gap: 48px;
+    }
+    .sidebar { position: sticky; top: 90px; align-self: start; }
+    .avatar {
+      width: 170px; height: 170px; border-radius: 50%;
+      object-fit: cover; display: block; margin-bottom: 16px;
+      background: #dfe6ee;
+    }
+    .sidebar h1 { font-size: 24px; margin: 0 0 4px; }
+    .sidebar .role { margin: 0; color: var(--muted); }
+    .sidebar .aff { margin: 0 0 16px; color: var(--muted); font-size: 15px; }
+    .links { list-style: none; padding: 0; margin: 0; font-size: 15px; }
+    .links li { margin: 6px 0; overflow-wrap: anywhere; }
+    .links i { width: 20px; color: var(--muted); }
+    .interests { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
+    .interests-title { font-weight: 600; font-size: 15px; margin-bottom: 8px; }
+    .interests ul { list-style: none; padding: 0; margin: 0; font-size: 15px; color: var(--muted); }
+    .interests li { margin: 4px 0; }
+
+    /* sections */
+    .section { margin-bottom: 44px; }
+    .section h2 {
+      font-size: 22px; margin: 0 0 16px; padding-bottom: 6px;
+      border-bottom: 1px solid var(--line);
+    }
+    .section p { margin: 0 0 12px; }
+    .highlight { color: var(--accent); }
+
+    /* news & lists with dates */
+    .news { list-style: none; padding: 0; margin: 0; }
+    .news li { margin: 0 0 8px; }
+    .news .date { font-weight: 600; margin-right: 6px; }
+    .plain { margin: 0; padding-left: 20px; }
+    .plain li { margin: 0 0 6px; }
+
+    /* publications */
+    .paper {
+      padding: 16px 20px; margin-bottom: 18px;
+      border: 1px solid var(--line); border-radius: 8px; background: var(--bg-soft);
+    }
+    .paper h3 { font-size: 17px; margin: 0 0 6px; line-height: 1.4; }
+    .paper p { margin: 0 0 6px; font-size: 15px; }
+    .venue { font-style: italic; font-weight: 600; }
+    .badge {
+      display: inline-block; font-size: 12px; font-weight: 600; font-style: normal;
+      padding: 1px 8px; margin-left: 6px; border-radius: 10px;
+      background: #e6f0fb; color: var(--link);
+    }
+    .plinks a { margin-right: 4px; }
+    .patents { margin-top: 6px; }
+
+    /* projects / experience / education */
+    .edu { list-style: none; padding: 0; margin: 0; }
+    .edu li { margin: 0 0 14px; padding-left: 14px; border-left: 3px solid var(--line); }
+    .edu .years { color: var(--muted); font-size: 14px; }
+    .edu .school { font-weight: 600; }
+    .edu .detail { color: var(--muted); font-size: 15px; }
+
+    footer { color: #999; font-size: 13px; text-align: center; padding: 20px; }
+
+    @media (max-width: 820px) {
+      main { grid-template-columns: 1fr; gap: 24px; }
+      .sidebar { position: static; text-align: center; }
+      .avatar { margin: 0 auto 16px; }
+      .links, .interests ul { display: inline-block; text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <nav class="nav">
+      <a class="brand" href="#about">Ziang Tian</a>
+      <a href="#about">About</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#honors">Honors</a>
+    </nav>
+  </header>
+
+  <main>
+    <aside class="sidebar">
+      <img class="avatar" src="images/avatar.jpg" alt="Ziang Tian">
+      <h1>Ziang Tian</h1>
+      <p class="role">Ph.D. Student</p>
+      <p class="aff">Department of Information Engineering (DEI), University of Padova</p>
+      <ul class="links">
+        <li><i class="fa-solid fa-location-dot"></i> Padova, Italy</li>
+        <li><i class="fa-solid fa-envelope"></i> <a href="mailto:ziang.tian@phd.unipd.it">ziang.tian@phd.unipd.it</a></li>
+        <li><a href="https://github.com/ZiangTianUnipd"><i class="fa-brands fa-github"></i> GitHub</a></li>
+        <li><a href="https://scholar.google.com/citations?user=RTMEkKMAAAAJ&amp;hl=en"><i class="fa-solid fa-graduation-cap"></i> Google Scholar</a></li>
+        <li><a href="ziang-tian-cv.pdf"><i class="fa-solid fa-file-lines"></i> CV</a></li>
+      </ul>
+      <div class="interests">
+        <div class="interests-title">Research Interests</div>
+        <ul>
+          <li>Deep Learning</li>
+          <li>Optimal Control</li>
+          <li>Intelligent &amp; Electrified Vehicles</li>
+        </ul>
+      </div>
+    </aside>
+
+    <article>
+      <section id="about" class="section">
+        <p>I am a Ph.D. student in Information Engineering at the
+          <a href="https://www.dei.unipd.it/en/">Department of Information Engineering (DEI)</a>,
+          <a href="https://www.unipd.it/en/">University of Padova</a>, Italy.
+          I work at the intersection of deep learning and optimal control, developing
+          <span class="highlight">learning-based optimal control methods for intelligent and electrified vehicles</span>.
+          My research explores how data-driven models can support safe, efficient and real-time
+          decision-making for complex dynamical systems.</p>
+        <p>Before my Ph.D., I received my M.Eng. in Vehicle Engineering and B.Eng. in Energy and Power Engineering
+          from <a href="https://english.bit.edu.cn/">Beijing Institute of Technology</a>, where I worked on robust
+          model predictive control, vehicle dynamics and energy-efficient control of electric vehicles.</p>
+      </section>
+
+      <section id="news" class="section">
+        <h2>🔥 News</h2>
+        <ul class="news">
+          <li><span class="date">2025.10</span> Started my Ph.D. at DEI, University of Padova.</li>
+          <li><span class="date">2025.06</span> Graduated from Beijing Institute of Technology, receiving the Beijing Outstanding Graduate and BIT Outstanding Graduate Thesis awards.</li>
+          <li><span class="date">2025.01</span> Our paper on tube-based robust MPC for 4-IWD electric vehicles is published in <em>Proc. IMechE, Part D</em>.</li>
+          <li><span class="date">2024.09</span> Presented our work on energy-efficient robust MPC stability control (oral) at AVEC '24.</li>
+        </ul>
+      </section>
+
+      <section id="publications" class="section">
+        <h2>📝 Publications</h2>
+
+        <div class="paper">
+          <div>
+            <h3>Tube-based Multi-objective Robust Model Predictive Steering and Torque Vectoring Control of 4-IWD Electric Vehicles</h3>
+            <p><strong>Ziang Tian</strong>, Erhang Li, Huilong Yu, Junqiang Xi</p>
+            <p class="venue">Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering, 2025 <span class="badge">Journal</span></p>
+            <p class="plinks"><a href="https://doi.org/10.1177/09544070241309139">Paper</a></p>
+          </div>
+        </div>
+
+        <div class="paper">
+          <div>
+            <h3>Energy Efficiency Oriented Robust Model Predictive Stability Control for Autonomous Electric Vehicles</h3>
+            <p><strong>Ziang Tian</strong>, Huilong Yu, Junqiang Xi</p>
+            <p class="venue">16th International Symposium on Advanced Vehicle Control (AVEC '24), 2024 <span class="badge">Oral</span></p>
+            <p class="plinks"><a href="https://doi.org/10.1007/978-3-031-70392-8_11">Paper</a></p>
+          </div>
+        </div>
+
+        <div class="paper">
+          <div>
+            <h3>Design of a Catapulted Self-deployable UAV</h3>
+            <p>Tian Lyu, Shan Qin, <strong>Ziang Tian</strong>, Qiyue Zhang, Yunjing Xu, Kexin Lin</p>
+            <p class="venue">Journal of Physics: Conference Series (AIIM 2021), 2022 <span class="badge">Oral</span></p>
+            <p class="plinks"><a href="https://doi.org/10.1088/1742-6596/2181/1/012042">Paper</a></p>
+          </div>
+        </div>
+
+        <p class="patents"><strong>Patents:</strong> 2 invention patents and 1 utility model patent, on vehicle electronic/electrical
+          architecture optimization, self-deploying UAVs and unmanned platforms.</p>
+      </section>
+
+      <section id="projects" class="section">
+        <h2>🔬 Research Projects</h2>
+        <ul class="edu">
+          <li>
+            <div class="years">2024.05 – 2024.12 · Industry research project</div>
+            <div class="school">Distributed Drive Technology Research, <a href="https://www.gacgroup.com/cn/">GAC Group</a></div>
+            <div class="detail">Developed MPC-based distributed-drive strategies for a four-wheel-legged special-purpose autonomous vehicle. Used phase-diagram analysis to define control constraints, supporting a journal submission and the AVEC '24 paper.</div>
+          </li>
+          <li>
+            <div class="years">2023.03 – 2023.07 · Industry research project</div>
+            <div class="school">Vehicle Dynamics Domain Control Functions, <a href="https://www.poissonsoft.com/">Shenzhen Poisson Software Technology Co., Ltd.</a></div>
+            <div class="detail">Developed an MPC-based torque-vectoring control algorithm for multi-objective optimization of motor energy consumption and vehicle handling stability; delivered C++ software, model files and technical reports.</div>
+          </li>
+          <li>
+            <div class="years">National Young Talent Project</div>
+            <div class="school">Multimodal Intelligent Unmanned Platform</div>
+            <div class="detail">Developed a dynamics model for a reconfigurable drive platform and designed multi-objective trajectory-tracking control across terrains, balancing tracking accuracy and energy consumption.</div>
+          </li>
+          <li>
+            <div class="years">Industry research project</div>
+            <div class="school">Real-time Vehicle Dynamics Simulation</div>
+            <div class="detail">Contributed to a high-fidelity real-time vehicle dynamics platform and evaluated handling stability and ride-comfort responses.</div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="experience" class="section">
+        <h2>💼 Experience</h2>
+        <ul class="edu">
+          <li>
+            <div class="school">Algorithm Engineering Intern, Beijing Jingwei HiRain Technologies Co., Ltd.</div>
+            <div class="detail">Developed Simulink-based vehicle electronic control algorithms and prepared system design specifications and test reports.</div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="education" class="section">
+        <h2>🎓 Education</h2>
+        <ul class="edu">
+          <li>
+            <div class="years">2025.10 – Present</div>
+            <div class="school">Ph.D. in Information Engineering, University of Padova, Italy</div>
+            <div class="detail">Department of Information Engineering (DEI). Research: deep learning and optimal control.</div>
+          </li>
+          <li>
+            <div class="years">2022.09 – 2025.06</div>
+            <div class="school">M.Eng. in Vehicle Engineering, Beijing Institute of Technology, China</div>
+            <div class="detail">Research: optimal control and multi-objective optimization. GPA 3.5 / 4.0 (Top 3.5%).</div>
+          </li>
+          <li>
+            <div class="years">2018.09 – 2022.06</div>
+            <div class="school">B.Eng. in Energy and Power Engineering, Beijing Institute of Technology, China</div>
+            <div class="detail">GPA 3.3 / 4.0 (Top 3.8%).</div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="honors" class="section">
+        <h2>🏆 Honors and Awards</h2>
+        <ul class="news">
+          <li><span class="date">2025</span> Beijing Outstanding Graduate</li>
+          <li><span class="date">2025</span> Outstanding Graduate, Beijing Institute of Technology</li>
+          <li><span class="date">2025</span> Outstanding Graduate Thesis Award, Beijing Institute of Technology</li>
+          <li><span class="date">2022</span> Outstanding Graduate, Beijing Institute of Technology</li>
+          <li><span class="date">2022–2023</span> Xiaomi Scholarship &amp; BIT First-Class Scholarship</li>
+        </ul>
+        <p style="margin-top:14px"><strong>Competitions</strong></p>
+        <ul class="plain">
+          <li>National First Prize, Formula Student Autonomous China (FSAC)</li>
+          <li>National Second Prize, "Challenge Cup" Special Competition</li>
+          <li>National Third Prize, China Postgraduate Mathematical Contest in Modeling</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer>© 2026 Ziang Tian</footer>
+</body>
+</html>
